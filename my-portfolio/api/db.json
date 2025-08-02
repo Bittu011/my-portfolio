@@ -1,0 +1,18 @@
+{
+  "home": {
+    "title": "Welcome to My IT Networking Hub",
+    "description": "Exploring the world of networking through practical labs, detailed blogs, and professional insights."
+  },
+  "about": {
+    "title": "About Me",
+    "content": "I am a dedicated IT networking professional with a passion for building and securing networks. This space is where I share my journey and knowledge."
+  },
+  "posts": [
+    {
+      "id": 1,
+      "title": "Getting Started with a Home Networking Lab",
+      "content": "A comprehensive guide to setting up your own networking lab. We'll cover hardware selection, virtualization, and initial configuration.",
+      "date": "2025-08-01"
+    }
+  ]
+}

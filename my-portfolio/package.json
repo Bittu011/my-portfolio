@@ -1,0 +1,17 @@
+{
+  "name": "dynamic-portfolio",
+  "version": "1.0.0",
+  "description": "A dynamic portfolio and blog for IT networking.",
+  "main": "api/server.js",
+  "scripts": {
+    "start": "netlify dev"
+  },
+  "dependencies": {
+    "express": "^4.17.1",
+    "body-parser": "^1.19.0",
+    "serverless-http": "^2.7.0"
+  },
+  "devDependencies": {
+    "netlify-cli": "^6.9.11"
+  }
+}
